@@ -2,28 +2,22 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>anja - health and wellness coach</title>
     <meta name="description" content="certified holistic health and wellness coach helping people build ownership, self-knowledge, and sustainable habits; also available for corporate wellness projects" />
     <link rel="icon" href="./img/favv.png" type="image/png">
-    <link rel="shortcut icon" href="./img/favv.png" type="image/png">
     <link rel="apple-touch-icon" href="./img/favv.png" type="image/png">
 
     <link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="stylesheet" href="css/media.css">
 	<link rel="stylesheet" href="libs/bootstrap/bootstrap-grid-3.3.1.min.css">
-    <link rel="stylesheet" href="libs/font-awesome-4.2.0/css/font-awesome.min.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.2/TweenMax.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.5/ScrollMagic.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.5/plugins/animation.gsap.js"></script>
+    <script>document.documentElement.className += ' js';</script>
 </head>
 
 <body>
@@ -37,7 +31,7 @@
         <div class="main_nav">
             <!-- collapsed navbar toggle -->
             <button type="button" class="navbar-toggle hidden-md hidden-lg">
-                <i class="fa fa-bars"></i>
+                <svg class="icon-bars" viewBox="0 0 1536 1792" aria-hidden="true" focusable="false"><rect width="1536" height="256" rx="64"/><rect y="512" width="1536" height="256" rx="64"/><rect y="1024" width="1536" height="256" rx="64"/></svg>
             </button>
 
             <!-- collapsed navbar content -->
@@ -49,21 +43,6 @@
             </ul>
         </div>
 
-        <!-- Social nav: visible on xs only (original behavior) -->
-        <nav class="social min-font-size hidden-lg hidden-sm hidden-xs">
-            <ul>
-                <li style="padding-left: 3rem; padding-right: 4rem">
-                    <button type="button" class="info-toggle fade-in-fwd">
-                        <img src="./img/fav.png" width="100px" alt="anja">
-                    </button>
-                </li>
-                <li class="listItem"><a href="index.html">about</a></li>
-                <li class="listItem"><a href="how-we-work.html">how we work</a></li>
-                <li class="listItem"><a href="transform.html">transform</a></li>
-                <li class="listItem"><a href="blog.html">blog</a></li>
-		<li class="listItem"><a href="https://www.instagram.com/_ms_anja_/">instagram</a></li>
-            </ul>
-        </nav>
     </div>
 
     <!-- Desktop nav: visible on md and lg (large screens) -->
@@ -80,6 +59,7 @@
 
 
 <div class="container">
+    <h1 class="visually-hidden">anja — certified health and wellness coach</h1>
 
     <!-- Intro button + hidden info -->
     <div class="row">
@@ -140,7 +120,7 @@
 			proactive protection that quietly compounds into resilience, energy, and peace of mind
             <br><br>
 			i’m beginning to explore <a href="hospitality.html">wellness hospitality & sustainability consulting</a> for hotels and guest-focused spaces.
-            i am also available for corporate wellness projects. if that’s relevant for your organization, <span id="email-link"></span> and let’s talk.<br>
+            i am also available for corporate wellness projects. if that’s relevant for your organization, <a href="mailto:anjahwc@gmail.com">email me</a> and let’s talk.<br>
         </p>
     </div>
 
@@ -148,26 +128,25 @@
     <div class="main-content col-md-6 col-sm-12 col-xs-12">
         <figure class="work item4">
             <img src="./img/recent.jpg" alt="savory plant-based breakfast with buckwheat-flax bread, edamame, roasted courgette, and pumpkin-tomato spread">
-            <span class="info">
-                <span class="text hidden-sm hidden-xs">
-                    <figcaption class="title">plant-based breakfast
+            <div class="info">
+                <div class="text hidden-sm hidden-xs">
+                    <div class="title">plant-based breakfast
 <br>
 simple, savory, satisfying
 <br><br>
 buckwheat-flax bread, edamame, leftover roasted courgette, and a pumpkin-tomato spread
 <br>
 it’s becoming one of my favorite ways to start the day
-<br>
-- edamame is a complete plant protein
-<br>
-- buckwheat and flax add soluble and insoluble fibre and omega-3s
-<br>
-- pumpkin seeds provide zinc and iron
-<br>
-- lemon juice helps absorb iron
-                    </figcaption>
-                </span>
-            </span>
+
+<ul class="dash-list">
+<li>edamame is a complete plant protein</li>
+<li>buckwheat and flax add soluble and insoluble fibre and omega-3s</li>
+<li>pumpkin seeds provide zinc and iron</li>
+<li>lemon juice helps absorb iron</li>
+</ul>
+                    </div>
+                </div>
+            </div>
         </figure>
     </div>
 </div>
@@ -178,17 +157,17 @@ it’s becoming one of my favorite ways to start the day
 <div class="row fade-in">
     <div class="main-content col-md-6 col-sm-12 col-xs-12">
         <figure class="work item4">
-            <img src="./img/IMG_1300.jpg" alt="relaxing in a hammock with healthy snacks">
-            <span class="info">
-                <span class="text hidden-sm hidden-xs">
-                    <figcaption class="title">hammock snacks ♡</figcaption>
-                </span>
-            </span>
+            <img src="./img/IMG_1300.jpg" alt="relaxing in a hammock with healthy snacks" loading="lazy" decoding="async">
+            <div class="info">
+                <div class="text hidden-sm hidden-xs">
+                    <div class="title">hammock snacks ♡</div>
+                </div>
+            </div>
         </figure>
     </div>
 
     <div class="main-content col-md-6 col-sm-12 col-xs-12">
-        <p>
+        <p class="flush-bottom">
             <br><br><br>
             my philosophy on wellness arises from my personal experience of childhood trauma and grief
             affecting my health and stalling my thriving. i believe that elevating your energy levels
@@ -200,16 +179,16 @@ it’s becoming one of my favorite ways to start the day
             <br>
             anjahwc@gmail.com
             <br><br>
-            i can provide:
-            <br><br>
-			- work under strict confidentiality<br>
-            - collaboration & accountability<br>
-            - insights into why your body has moved out of balance<br>
-			- a private audit of the hidden habits draining your energy, focus, and resilience<br>
-            - practical tools to support your wellbeing<br>
-            - an ethical and investigative approach<br>
-            - referrals when additional support is needed
-        </p>
+            i can provide:</p>
+        <ul class="body-list dash-list space-above-1">
+    <li>work under strict confidentiality</li>
+    <li>collaboration & accountability</li>
+    <li>insights into why your body has moved out of balance</li>
+    <li>a private audit of the hidden habits draining your energy, focus, and resilience</li>
+    <li>practical tools to support your wellbeing</li>
+    <li>an ethical and investigative approach</li>
+    <li>referrals when additional support is needed</li>
+        </ul>
     </div>
 </div>
 
@@ -229,37 +208,7 @@ it’s becoming one of my favorite ways to start the day
 </footer>
 
 <!-- Scripts -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-<script src="libs/jquery-mousewheel/jquery.mousewheel.min.js"></script>
-<script src="libs/waypoints/waypoints-1.6.2.min.js"></script>
-<script src="libs/scrollto/jquery.scrollTo.min.js"></script>
 <script src="js/common.js"></script>
-<script src="libs/respond/respond.min.js"></script>
-<script>
-  (function () {
-    const user = "anjahwc";
-    const domain = "gmail.com";
-    const email = user + "@" + domain;
-    const container = document.getElementById("email-link");
-    if (!container) {
-      console.error("No #email-link found.");
-      return;
-    }
-
-    // For debugging: show raw values in the console
-    console.log("Email parts:", { user, domain, email });
-
-    const link = document.createElement("a");
-    link.href = "mailto:" + email;
-    link.textContent = "email me";
-    link.classList.add("contact-email");
-
-    container.appendChild(link);
-
-    // Optional: also show the email as text after the link
-    // container.insertAdjacentText("afterend", " (" + email + ")");
-  })();
-</script>
 	
 </body>
 </html>
