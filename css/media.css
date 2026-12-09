@@ -1,0 +1,150 @@
+/*==========  Desktop First Method  ==========*/
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width : 1200px) {
+    p,
+    .body-list {
+        font-size: 15px;
+    }
+    .item4 .text {
+        font-size: 14px;
+    }
+}
+
+/* Only apply these margins on screens 992px and wider */
+@media (min-width: 992px) {
+    .item4 {
+        margin-top: 30px;
+        margin-left: 80px;
+    }
+}
+
+@media (max-width: 991px) {
+    .item9 .text {
+        display: none;
+    }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 992px) {
+    .main_nav {
+        padding-top: 0;
+    }
+    .navbar-nav {
+        display: none;
+        background-color: white;
+        position: absolute;
+        top: 45px;
+        left: 0;
+        width: 100%;
+        height: 100vh !important;
+        z-index: 3000;
+        padding-top: 50px;
+    }
+    .navbar-nav li {
+        display: block !important;
+        padding: 15px;
+        text-align: center;
+        vertical-align: middle;
+    }
+    .navbar-nav li a {
+        vertical-align: middle;
+        letter-spacing: 1px;
+    }
+    .info {
+        position: absolute;
+        display: block;
+        top: 0px;
+        left: 0px;
+        right: 0px;
+        bottom: 0px;
+        background-color: transparent !important;
+    }
+    .text {
+        letter-spacing: normal;
+        top: 5%;
+        left: 5%;
+    }
+    .info-toggle {
+        padding-top: 90px;
+    }
+    .info-hidden {
+        padding-top: 20px;
+        padding-bottom: 1.5rem;
+        margin-top: 20px;
+    }
+    .listItem a:link:after,
+    .listItem a:visited:after {
+        top: 0.7em !important;
+        height: 3px;
+    }
+    .title {
+        background-color: white;
+        padding: 0px 5px;
+        text-align: left;
+        font-size: 10px;
+        font-weight: 600;
+    }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width : 768px) {
+    p,
+    .body-list {
+        font-size: 14px;
+    }
+    .item7 {
+        grid-column: span 6;
+        grid-row: span 1;
+    }
+    .item8 {
+        grid-column: span 6;
+        grid-row: span 1;
+    }
+    .title {
+        font-size: 13px;
+    }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width : 480px) {
+    .title {
+        font-size: 10px;
+    }
+    .listItem a:link:after,
+    .listItem a:visited:after {
+        height: 2px;
+    }
+}
+
+
+/*==========  Mobile First Method  ==========*/
+
+/* Medium Devices, Desktops */
+@media only screen and (min-width : 992px) {
+    .main-button-margin {
+        margin-top: -4rem;
+    }
+}
+
+/* Extra Large Screens */
+@media only screen and (min-width : 2115px) {
+    .main-button-margin {
+        margin-top: 25px;
+    }
+}
+
+@media only screen and (min-width : 2300px) {
+    .listItem a:link:after,
+    .listItem a:visited:after {
+        top: 0.8em !important;
+    }
+    .transform-right-first {
+        transform-origin: 100% 100% 0;
+        transform: rotate(90deg) translate(8rem,0);
+    }
+    .transform-right {
+        transform-origin: 100% 100% 0;
+        transform: rotate(90deg) translate(17rem,0);
+    }
+}
